@@ -41,7 +41,7 @@
 
 ### 17. 获得文件名或者目录名：dirname    --- 记忆：directory name
 
-### 18. 显示文件：cat    --- 记忆：concatenate
+### 18. 显示文件：cat/more  more为分页查看    --- 记忆：concatenate
 
 ### 19. 倒着显示：tac    --- 记忆：tape archive
 
@@ -58,3 +58,7 @@
 ### 25. 压缩文件：tar
 
 ### 26. 修改文件：vi
+
+### 27. 保存退出：ESC + :wq　  --- 记忆：write quit
+
+### 28. 强制退出：q!  
